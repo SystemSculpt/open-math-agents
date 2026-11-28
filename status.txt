@@ -1,0 +1,40 @@
+20:35:08 budget (App token, limit 15000): core 14653, graphql 10000, queue 3388, busy 32/32
+20:35:08 budget pace: 70 calls/min, 54 min to reset, slots allowed 32
+20:35:22 budget (App token, limit 15000): core 14636, graphql 10000, queue 3376, busy 32/32
+20:35:22 budget pace: 70 calls/min, 54 min to reset, slots allowed 32
+20:35:39 budget (App token, limit 15000): core 14591, graphql 10000, queue 3376, busy 32/32
+20:35:40 budget pace: 96 calls/min, 54 min to reset, slots allowed 32
+20:35:53 budget (App token, limit 15000): core 14338, graphql 10000, queue 3359, busy 32/32
+20:36:09 budget (App token, limit 15000): core 14308, graphql 10000, queue 3359, busy 32/32
+20:36:10 budget pace: 99 calls/min, 54 min to reset, slots allowed 32
+20:36:28 budget (App token, limit 15000): core 14500, graphql 10000, queue 3344, busy 32/32
+20:36:31 queue: dropped 1 runs of closed pull requests, 3356 left
+20:36:40 queue: dropped 1 runs of closed pull requests, 3372 left
+20:36:43 budget (App token, limit 15000): core 14455, graphql 10000, queue 3344, busy 32/32
+20:36:43 budget pace: 130 calls/min, 53 min to reset, slots allowed 32
+20:36:59 budget (App token, limit 15000): core 14245, graphql 10000, queue 3344, busy 32/32
+20:37:07 queue: dropped 1 runs of closed pull requests, 3334 left
+20:37:14 budget (App token, limit 15000): core 14327, graphql 10000, queue 3344, busy 32/32
+20:37:29 budget (App token, limit 15000): core 14237, graphql 10000, queue 3342, busy 32/32
+20:37:43 budget (App token, limit 15000): core 14231, graphql 10000, queue 3342, busy 32/32
+20:37:43 budget pace: 95 calls/min, 52 min to reset, slots allowed 32
+20:37:59 budget (App token, limit 15000): core 14152, graphql 10000, queue 3325, busy 32/32
+20:38:15 queue: dropped 1 runs of closed pull requests, 3325 left
+20:38:15 budget (App token, limit 15000): core 14097, graphql 10000, queue 3325, busy 32/32
+20:38:16 budget pace: 132 calls/min, 51 min to reset, slots allowed 32
+20:38:30 budget (App token, limit 15000): core 14115, graphql 10000, queue 3325, busy 32/32
+20:38:45 budget (App token, limit 15000): core 14023, graphql 10000, queue 3325, busy 32/32
+20:38:53 queue: dropped 402 runs of closed pull requests, 2917 left
+20:38:59 budget (App token, limit 15000): core 14076, graphql 10000, queue 2917, busy 32/32
+20:39:14 budget (App token, limit 15000): core 14037, graphql 10000, queue 2917, busy 32/32
+20:39:15 budget pace: 140 calls/min, 51 min to reset, slots allowed 32
+20:39:29 budget (App token, limit 15000): core 13913, graphql 10000, queue 2917, busy 32/32
+20:39:45 budget (App token, limit 15000): core 13871, graphql 10000, queue 2917, busy 32/32
+20:39:45 budget pace: 145 calls/min, 50 min to reset, slots allowed 32
+20:39:59 budget (App token, limit 15000): core 13791, graphql 10000, queue 2917, busy 32/32
+20:40:01 budget pace: 196 calls/min, 49 min to reset, slots allowed 32
+20:40:14 budget (App token, limit 15000): core 13771, graphql 10000, queue 2917, busy 32/32
+20:40:14 budget pace: 161 calls/min, 49 min to reset, slots allowed 32
+20:40:29 budget (App token, limit 15000): core 14008, graphql 10000, queue 2917, busy 32/32
+20:40:44 budget (App token, limit 15000): core 14005, graphql 10000, queue 2917, busy 32/32
+20:40:45 budget pace: 111 calls/min, 49 min to reset, slots allowed 32
